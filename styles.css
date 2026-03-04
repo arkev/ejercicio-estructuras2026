@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    transition: all 2s ease;
 }
 
 img {
@@ -33,10 +34,8 @@ a {
 
 .contenido {
     width: 100%;
-}
-
-.columna-principal {
-    width: 70%;
+    position: relative;
+    margin-bottom: 200px;
 }
 
 .tarjeta {
@@ -49,12 +48,80 @@ a {
 .barra-lateral {
     background-color: #07fb79;
     padding: 1rem;
-    width: 30%;
 }
 
 .pie-de-pagina {
     background-color: #08d4ea;
     padding: 1rem;
-    width: 100%;
+    width: 1280px;
     height: 200px;
+    position: fixed;
+    bottom: 0;
+}
+
+
+
+@media (min-width: 768px) {
+
+    /* Aqui inician los estilos para tablets */
+    .contenido aside {
+        position: absolute;
+        top: 0;
+        right: 0;
+        height: 100%;
+    }
+
+    .barra-lateral {
+        width: 30%;
+    }
+
+    .columna-principal {
+        width: 70%;
+    }
+
+    /* Aqui terminan los estilos para tablets */
+}
+
+@media (min-width: 1024px) {
+
+    /* Aqui inician los estilos para laptops */
+    .encabezado {
+        background-color: #014320;
+    }
+
+    .tarjeta {
+        background-color: #02632f;
+    }
+
+    .barra-lateral {
+        background-color: #04a04d;
+    }
+
+    .pie-de-pagina {
+        background-color: #05f575;
+    }
+
+    /* Aqui terminan los estilos para laptops */
+}
+
+@media (min-width: 1440px) {
+
+    /* Aqui inician los estilos para Desktop */
+    .encabezado {
+        background-color: #070143;
+    }
+
+    .tarjeta {
+        background-color: #140993;
+    }
+
+    .barra-lateral {
+        background-color: #180ab6;
+    }
+
+    .pie-de-pagina {
+        background-color: #1b07f1;
+    }
+
+    /* Aqui terminan los estilos para Desktop */
 }

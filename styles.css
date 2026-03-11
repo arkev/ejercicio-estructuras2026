@@ -35,7 +35,6 @@ a {
 
 .contenido {
     width: 100%;
-    font-size: 0;
 }
 
 .tarjeta {
@@ -62,19 +61,18 @@ a {
 @media (min-width: 768px) {
 
     /* Aqui inician los estilos para tablets */
+    .contenido {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
     .columna-principal {
-        display: inline-block;
-        vertical-align: top;
-        width: 70%;
-        font-size: 1rem;
+        flex: 0 0 70%;
     }
 
     .barra-lateral {
-        display: inline-block;
-        vertical-align: top;
-        width: 30%;
+        flex: 0 0 30%;
         height: 600px;
-        font-size: 1rem;
     }
 
     /* Aqui terminan los estilos para tablets */

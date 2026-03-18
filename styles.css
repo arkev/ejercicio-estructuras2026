@@ -10,6 +10,15 @@ img {
     max-width: 100%;
 }
 
+.row {
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.columna-principal {
+    padding: 0;
+}
+
 ul,
 ol {
     list-style: none;
@@ -57,22 +66,16 @@ a {
 }
 
 
-
 @media (min-width: 768px) {
 
     /* Aqui inician los estilos para tablets */
-    .contenido {
-        display: flex;
-        flex-wrap: wrap;
+
+    .barra-lateral {
+        height: 600px;
     }
 
     .columna-principal {
-        flex: 0 0 70%;
-    }
-
-    .barra-lateral {
-        flex: 0 0 30%;
-        height: 600px;
+        padding-right: .5rem;
     }
 
     /* Aqui terminan los estilos para tablets */
